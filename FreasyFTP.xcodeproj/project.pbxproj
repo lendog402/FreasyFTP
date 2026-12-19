@@ -1,0 +1,309 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000001 /* FreasyFTPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000010 /* FreasyFTPApp.swift */; };
+		B00000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* ContentView.swift */; };
+		B00000000000000000000003 /* SitesPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* SitesPane.swift */; };
+		B00000000000000000000004 /* RemotePane.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* RemotePane.swift */; };
+		B00000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* Assets.xcassets */; };
+		B00000000000000000000006 /* Site.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000015 /* Site.swift */; };
+		B00000000000000000000007 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000016 /* KeychainStore.swift */; };
+		B00000000000000000000008 /* SiteStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000017 /* SiteStore.swift */; };
+		B00000000000000000000009 /* SiteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000018 /* SiteEditorView.swift */; };
+		B0000000000000000000000A /* FTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000019 /* FTPClient.swift */; };
+		B0000000000000000000000B /* FTPError.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001A /* FTPError.swift */; };
+		B0000000000000000000000C /* RemoteEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001B /* RemoteEntry.swift */; };
+		B0000000000000000000000D /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001C /* SessionManager.swift */; };
+		B0000000000000000000000E /* Transfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001D /* Transfer.swift */; };
+		B0000000000000000000000F /* TransferManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000001E /* TransferManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000010 /* FreasyFTPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreasyFTPApp.swift; sourceTree = "<group>"; };
+		B00000000000000000000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B00000000000000000000012 /* SitesPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SitesPane.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* RemotePane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemotePane.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000000000000000000015 /* Site.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Site.swift; sourceTree = "<group>"; };
+		B00000000000000000000016 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000017 /* SiteStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteStore.swift; sourceTree = "<group>"; };
+		B00000000000000000000018 /* SiteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteEditorView.swift; sourceTree = "<group>"; };
+		B00000000000000000000019 /* FTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FTPClient.swift; sourceTree = "<group>"; };
+		B0000000000000000000001A /* FTPError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FTPError.swift; sourceTree = "<group>"; };
+		B0000000000000000000001B /* RemoteEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteEntry.swift; sourceTree = "<group>"; };
+		B0000000000000000000001C /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		B0000000000000000000001D /* Transfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transfer.swift; sourceTree = "<group>"; };
+		B0000000000000000000001E /* TransferManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransferManager.swift; sourceTree = "<group>"; };
+		B00000000000000000000020 /* FreasyFTP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FreasyFTP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		B00000000000000000000030 = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000031 /* FreasyFTP */,
+				B00000000000000000000039 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B00000000000000000000031 /* FreasyFTP */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000032 /* App */,
+				B00000000000000000000033 /* Views */,
+				B00000000000000000000034 /* Models */,
+				B00000000000000000000037 /* FTP */,
+				B00000000000000000000036 /* Resources */,
+			);
+			path = FreasyFTP;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000032 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000010 /* FreasyFTPApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000033 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000011 /* ContentView.swift */,
+				B00000000000000000000012 /* SitesPane.swift */,
+				B00000000000000000000013 /* RemotePane.swift */,
+				B00000000000000000000018 /* SiteEditorView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000034 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000015 /* Site.swift */,
+				B00000000000000000000016 /* KeychainStore.swift */,
+				B00000000000000000000017 /* SiteStore.swift */,
+				B0000000000000000000001C /* SessionManager.swift */,
+				B0000000000000000000001E /* TransferManager.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000037 /* FTP */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000019 /* FTPClient.swift */,
+				B0000000000000000000001A /* FTPError.swift */,
+				B0000000000000000000001B /* RemoteEntry.swift */,
+				B0000000000000000000001D /* Transfer.swift */,
+			);
+			path = FTP;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000036 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000014 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000039 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000020 /* FreasyFTP.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B00000000000000000000040 /* FreasyFTP */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00000000000000000000050 /* Build configuration list for PBXNativeTarget "FreasyFTP" */;
+			buildPhases = (
+				B00000000000000000000060 /* Sources */,
+				B00000000000000000000061 /* Frameworks */,
+				B00000000000000000000062 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FreasyFTP;
+			productReference = B00000000000000000000020 /* FreasyFTP.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B00000000000000000000070 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					B00000000000000000000040 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = B00000000000000000000080 /* Build configuration list for PBXProject "FreasyFTP" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B00000000000000000000030;
+			productRefGroup = B00000000000000000000039 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B00000000000000000000040 /* FreasyFTP */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B00000000000000000000062 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B00000000000000000000060 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000001 /* FreasyFTPApp.swift in Sources */,
+				B00000000000000000000002 /* ContentView.swift in Sources */,
+				B00000000000000000000003 /* SitesPane.swift in Sources */,
+				B00000000000000000000004 /* RemotePane.swift in Sources */,
+				B00000000000000000000006 /* Site.swift in Sources */,
+				B00000000000000000000007 /* KeychainStore.swift in Sources */,
+				B00000000000000000000008 /* SiteStore.swift in Sources */,
+				B00000000000000000000009 /* SiteEditorView.swift in Sources */,
+				B0000000000000000000000A /* FTPClient.swift in Sources */,
+				B0000000000000000000000B /* FTPError.swift in Sources */,
+				B0000000000000000000000C /* RemoteEntry.swift in Sources */,
+				B0000000000000000000000D /* SessionManager.swift in Sources */,
+				B0000000000000000000000E /* Transfer.swift in Sources */,
+				B0000000000000000000000F /* TransferManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B00000000000000000000061 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B00000000000000000000090 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_TESTABILITY = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B00000000000000000000091 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B00000000000000000000092 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lenwitte.FreasyFTP;
+				PRODUCT_NAME = FreasyFTP;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B00000000000000000000093 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lenwitte.FreasyFTP;
+				PRODUCT_NAME = FreasyFTP;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B00000000000000000000080 /* Build configuration list for PBXProject "FreasyFTP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00000000000000000000090 /* Debug */,
+				B00000000000000000000091 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B00000000000000000000050 /* Build configuration list for PBXNativeTarget "FreasyFTP" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00000000000000000000092 /* Debug */,
+				B00000000000000000000093 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B00000000000000000000070 /* Project object */;
+}

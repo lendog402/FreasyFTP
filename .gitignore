@@ -1,0 +1,47 @@
+# === macOS ===
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.Simulation
+.NetworkStorage.png
+.apdisk
+
+# === Xcode user-specific state (never commit) ===
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcworkspacedata
+*.xccheckout
+*.xcscmblueprint
+
+# === Build output ===
+build/
+dist/
+DerivedData/
+*.xcresult
+*.xcarchive
+*.ipa
+
+# === Packaging output (make_dmg.sh) ===
+.dmg_staging/
+
+# === Debug symbols ===
+*.dSYM
+*.dSYM.zip
+
+# === Code signing / notarization secrets — never commit ===
+*.p12
+*.pfx
+*.cer
+*.cert
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p7b
+
+# === Swift Package Manager (if ever added) ===
+.build/
+Packages/
+Package.resolved
